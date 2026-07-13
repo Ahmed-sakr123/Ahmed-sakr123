@@ -92,6 +92,6 @@
 
 # 📫 Contact Me
 
-* LinkedIn: https://linkedin.com/in/YOUR_LINK
-* Email: [yourmail@example.com](mailto:yourmail@example.com)
-* GitHub: https://github.com/YOUR_USERNAME
+* LinkedIn:www.linkedin.com/in/ahmed-sakr-874bb91bb
+* Email: ahmedsakr10103010@gmail.com
+* GitHub:[ https://github.com/YOUR_USERNAME](https://github.com/Ahmed-sakr123)
