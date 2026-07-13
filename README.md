@@ -1,97 +1,216 @@
-# 👋 Hello There! I'm Ahmed Saqr
+# 👋 Hi, I'm Ahmed Saqr
 
-### Backend Developer & AI Enthusiast 🚀
+<h3 align="center">
+🚀 Backend .NET Developer | AI & Machine Learning Enthusiast
+</h3>
 
-<p align="left">
-  <a href="https://github.com/YOUR_USERNAME">
-    <img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&label=Profile%20Views&color=0e75b6&style=flat" alt="profile views" />
-  </a>
+<p align="center">
+Building scalable backend applications with ASP.NET Core while exploring the world of Artificial Intelligence.
+</p>
 
-  <a href="https://github.com/YOUR_USERNAME?tab=followers">
-    <img alt="GitHub followers" src="https://img.shields.io/github/followers/YOUR_USERNAME?style=flat&logo=github">
-  </a>
+<p align="center">
+<a href="https://github.com/Ahmed-sakr123">
+<img src="https://komarev.com/ghpvc/?username=Ahmed-sakr123&label=Profile%20Views&color=0e75b6&style=for-the-badge" />
+</a>
 
-  <a href="https://linkedin.com/in/YOUR_LINK">
-    <img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Connect-blue?logo=linkedin">
-  </a>
+<a href="https://github.com/Ahmed-sakr123?tab=followers">
+<img src="https://img.shields.io/github/followers/Ahmed-sakr123?style=for-the-badge&logo=github" />
+</a>
+
+<a href="https://www.linkedin.com/in/ahmed-sakr-874bb91bb">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" />
+</a>
+
+<img src="https://img.shields.io/badge/Location-Egypt-red?style=for-the-badge"/>
+
+<img src="https://img.shields.io/badge/Open%20To-Work-success?style=for-the-badge"/>
+
 </p>
 
 ---
 
-## 🚀 About Me
+# 💫 About Me
 
-* 💻 Backend Developer passionate about scalable systems
-* 🤖 Currently learning and building with AI
-* 🧠 Interested in Machine Learning & Automation
-* 🔥 Love solving real-world problems with code
-* 📚 Always learning new technologies
-* 🌍 Based in Egypt
+💻 Backend Developer focused on **ASP.NET Core** and **C#**
+
+🤖 Passionate about **Artificial Intelligence**, **Machine Learning**, and Automation
+
+🛠 Love designing clean, scalable backend systems and REST APIs
+
+📚 Always learning modern technologies and improving problem-solving skills
+
+🌍 Based in Egypt
 
 ---
 
-## 🛠 Tech Stack
+# 🚀 Current Focus
 
-<table>
-  <tr>
-    <td align="center" width="96">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="48" height="48" alt="Python" />
-      <br>Python
-    </td>
+- ASP.NET Core Web API
+- Entity Framework Core
+- SQL Server
+- Clean Architecture
+- Machine Learning
+- Deep Learning
+- Python for AI
+- Data Structures & Algorithms
 
- 
+---
 
-   <td align="center" width="96">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" width="48" height="48" alt="MySQL" />
-      <br>MySQL
-    </td>
+# 🛠 Tech Stack
 
-   <td align="center" width="96">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="48" height="48" alt="JavaScript" />
-      <br>JavaScript
-    </td>
+## Backend
 
-   <td align="center" width="96">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="48" height="48" alt="Git" />
-      <br>Git
-    </td>
+<p>
+<img src="https://skillicons.dev/icons?i=cs,dotnet,visualstudio" />
+</p>
 
+## AI & Machine Learning
 
+<p>
+<img src="https://skillicons.dev/icons?i=python,tensorflow,pytorch,opencv" />
+</p>
 
-   <td align="center" width="96">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" width="48" height="48" alt="Linux" />
-      <br>Linux
-    </td>
+## Database
 
+<p>
+<img src="https://skillicons.dev/icons?i=mysql,sqlite" />
+</p>
 
-  </tr>
-</table>
+## Frontend
+
+<p>
+<img src="https://skillicons.dev/icons?i=html,css,js,bootstrap" />
+</p>
+
+## Tools
+
+<p>
+<img src="https://skillicons.dev/icons?i=git,github,linux,vscode,postman" />
+</p>
+
+---
+
+# 📚 Currently Learning
+
+- ASP.NET Core MVC
+- ASP.NET Core Web API
+- Entity Framework Core
+- LINQ
+- SQL Server
+- Clean Architecture
+- Design Patterns
+- Machine Learning
+- Deep Learning
+- Computer Vision
+
+---
+
+# 🎯 2026 Goals
+
+✅ Become a Professional Backend .NET Developer
+
+✅ Build AI-powered Applications
+
+✅ Master ASP.NET Core
+
+✅ Learn Cloud Deployment
+
+✅ Contribute to Open Source
+
+✅ Build SaaS Products
 
 ---
 
 # 📈 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight" />
+
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=Ahmed-sakr123&show_icons=true&theme=tokyonight&hide_border=true"/>
+
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ahmed-sakr123&layout=compact&theme=tokyonight&hide_border=true"/>
+
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_USERNAME&theme=tokyonight" />
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=Ahmed-sakr123&theme=tokyonight&hide_border=true"/>
+
 </p>
 
 ---
 
-# 🌟 Current Goals
+# 🏆 GitHub Trophies
 
-* 🚀 Become an advanced AI Engineer
-* ⚡ Build powerful backend systems
-* 🤝 Contribute to Open Source
-* 🧠 Master Machine Learning
-* 🔥 Launch my own SaaS projects
+<p align="center">
+
+<img src="https://github-profile-trophy.vercel.app/?username=Ahmed-sakr123&theme=tokyonight&margin-w=15&margin-h=15&no-frame=true"/>
+
+</p>
 
 ---
 
-# 📫 Contact Me
+# 📊 Contribution Graph
 
-* LinkedIn:www.linkedin.com/in/ahmed-sakr-874bb91bb
-* Email: ahmedsakr10103010@gmail.com
-* GitHub:[ https://github.com/YOUR_USERNAME](https://github.com/Ahmed-sakr123)
+<p align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Ahmed-sakr123&theme=tokyo-night"/>
+
+</p>
+
+---
+
+# 💻 Languages & Tools
+
+<p align="center">
+
+<img src="https://skillicons.dev/icons?i=cs,dotnet,python,tensorflow,pytorch,mysql,git,github,linux,js,html,css,bootstrap,postman,vscode"/>
+
+</p>
+
+---
+
+# 🌟 Featured Projects
+
+🔹 ASP.NET Core REST API
+
+🔹 Authentication & Authorization System
+
+🔹 AI Image Classification
+
+🔹 Machine Learning Models
+
+🔹 SQL Database Projects
+
+🔹 Clean Architecture Projects
+
+---
+
+# 🤝 Let's Connect
+
+<p align="center">
+
+<a href="mailto:ahmedsakr10103010@gmail.com">
+<img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+
+<a href="https://www.linkedin.com/in/ahmed-sakr-874bb91bb">
+<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin"/>
+</a>
+
+<a href="https://github.com/Ahmed-sakr123">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github"/>
+</a>
+
+</p>
+
+---
+
+# 💡 Quote
+
+> **"First, solve the problem. Then, write the code."** – John Johnson
+
+---
+
+<h3 align="center">
+⭐ Thanks for visiting my profile ⭐
+</h3>
